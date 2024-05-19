@@ -1,4 +1,5 @@
 <div align="right">
  <small>Lui Holliday, 2024</small>
- <small>[Homepage](https://luiholliday.netlify.app/)</small>
+<br/>
+ <a href=https://luiholliday.netlify.app/>Homepage</a>
 </div>
