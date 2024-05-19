@@ -1,6 +1,6 @@
 # Quickstart
 
-## Upload words
+### Upload words
 
 The first thing you need to do is upload some words into the database to be quizzed on later.
 
